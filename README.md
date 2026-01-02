@@ -60,8 +60,4 @@
 
 ---
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=logeshwaran29082002&show_icons=true&locale=en&layout=compact" alt="logeshwaran29082002" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=logeshwaran29082002&show_icons=true&locale=en" alt="logeshwaran29082002" /></p>
-
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=logeshwaran29082002" alt="logeshwaran29082002" /></p>
